@@ -1,0 +1,305 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width:100%;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+header img {
+    width: 100px;
+    height: 100px;
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 1rem;
+}
+
+
+header h2 {
+    font-size: 16px;
+    color: #666;
+    margin-top: 1rem;
+}
+
+header button {
+    background-color: #020608;
+    color: #333;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+.main_container {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    height: 100vh;
+    width: 100vw;
+    padding-top: 2rem;
+}
+
+.left_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+    height: 100%;
+    width: 100%;
+    background-color: #000;
+    border-radius: 10px;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+}
+
+.left_container h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    margin-top: 3rem;
+    margin-right: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.left_container button {
+    /* background-color: #020608;
+    color: #fff; */
+    text-align: center;
+    text-align-last: center;
+    color: #615858;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 1rem;
+    background-color: #242323;
+    margin-top: 1rem;
+    margin-right: 2.5rem;
+    margin-left:-1rem;
+}
+
+.left_container button:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+.top-buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: right;
+    height: 100%;
+    width: 100%;
+    margin-top: 1rem;
+
+}
+
+.save-button {
+    text-align: center;
+    text-align-last: center;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 0.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 1rem;
+    background-color: #000;
+    margin-top: 1rem;
+    margin-right: 2.5rem;
+    width: 15%;
+}
+
+.cancel-button {
+    text-align: center;
+    text-align-last: center;
+    color: #000;
+    border: none;
+    padding: 0.5rem 0.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 1rem;
+    background-color: #fff;
+    margin-top: 1rem;
+    width: 15%;
+}
+
+.save-button:hover {
+    background-color: #242323;
+    color: #615858;
+}
+
+.cancel-button:hover {
+    background-color: #e3e3e3;
+    color: #383838;
+}
+
+
+.input-fields {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 3rem;
+    width: 100%;
+    max-width: 500px;
+}
+
+.input-fields p {
+    width: 100%;
+    margin: 0 0 0.4rem 0;
+    font-size: 16px;
+    font-weight: bold;
+    color: #383838;
+    text-align: left;
+}
+
+.input-fields input, textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 5px;
+    background-color: #ababab;
+    margin: 0 0 1rem 0;
+    box-sizing: border-box;
+
+}
+
+.create-button button:hover {
+    background-color: #242323;
+    color: #fff;
+}
+
+.projects-container {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: left;
+    height: 100%;
+    width: 100%;
+    margin-left: 2.5rem;
+}
+
+.projects-container button {
+    font-size: 12px;
+    color: #615858;
+    margin-top: 0.5rem;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+    background-color: #000;
+}
+
+.projects-container button:hover {
+    background-color: #242323;
+    color: #fff;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #ccc;
+    margin: 1rem 0;
+    /* margin-left: 2.5rem;
+    margin-right: 2.5rem; */
+}
+
+.active-project-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    /* margin-left: 2.5rem;
+    margin-right: 2.5rem; */
+}
+
+.active-project-header h1 {
+    font-size: 24px;
+    font-weight: bold;
+
+}
+
+.active-project-header button {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.active-project-properties {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    /* margin-left: 2.5rem;
+    margin-right: 2.5rem; */
+}
+
+.active-project-properties p {
+    font-size: 16px;
+    color: #000;
+}
+
+.active-project-container {
+    margin-left: 2.5rem;
+    margin-right: 2.5rem;
+}
+
+.active-project-task {
+    display: flex;
+    flex-direction: row;
+    align-items: left;
+    justify-content: left;
+    border-radius: 15px;
+    margin-bottom: 3rem;
+
+}
+
+.active-project-container input {
+    background-color: #ababab;
+    border-radius: 15px;
+}
+
+.active-project-tasks {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: space-between;
+    border-radius: 5px;
+}
+
+.active-project-tasks li {
+    display: flex;
+    flex-direction: row;
+    align-items: left;
+    justify-content: space-between;
+    gap: 1rem;
+    border-radius: 5px;
+    padding: 0.5rem;
+    background-color: #e3e3e3;
+}
+
+.active-project-tasks p {
+    margin: 0;
+}
+
+.active-project-properties p {
+    font-size: 16px;
+    color: #000;
+}
+
+.active-project-properties h3 {
+    font-size: 16px;
+    color: #a8a8a8;
+
+}
