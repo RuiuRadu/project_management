@@ -83,6 +83,7 @@ function handleSelectProject(project) {
         project={project} 
         setProject={setProject} 
         onSave={handleAddProject}
+        setShowCreateProject={setShowCreateProject}
         />}
         {showCreateProject==='active-project' && 
         <ActiveProject 

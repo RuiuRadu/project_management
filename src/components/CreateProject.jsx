@@ -1,13 +1,8 @@
-// import { useState } from "react";
 
 
 
-export default function CreateProject({project, setProject, onSave}) {
-//   const [project, setProject] = useState({
-//     title: "",
-//     description: "",
-//     dueDate: "",
-//   });
+export default function CreateProject({project, setProject, onSave, setShowCreateProject}) {
+
 
   function onChangeTitle(e) {
     setProject({ ...project, title: e.target.value });
@@ -28,6 +23,7 @@ function onCancel() {
     description: "",
     dueDate: "",
   });
+  setShowCreateProject('no-project');
 }
 
   return (

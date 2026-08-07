@@ -1,7 +1,7 @@
 export default function YourProjects({addProject, projects, handleSelectProject}) {
     return (
         <>
-        <div>
+        <div className="your-projects-header">
             <h1>Your Projects</h1>
             <button onClick={addProject}>+ Add Project</button>
         </div>
@@ -18,8 +18,7 @@ export default function YourProjects({addProject, projects, handleSelectProject}
     )
 } 
 
-{/* <p>{project.description}</p>
-                    <p>{project.dueDate}</p> */}
+
 
 
                     

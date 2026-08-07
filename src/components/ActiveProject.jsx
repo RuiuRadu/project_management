@@ -50,7 +50,7 @@ function handleDeleteTask(index) {
         <div className="active-project-container">
 
             <div className="active-project-header">
-                <h1>{currentProject.title}</h1>
+                <h1><b>{currentProject.title}</b></h1>
                 <button onClick={() => handleDeleteProject(currentProject.id)}>Delete</button>
             </div>
 
